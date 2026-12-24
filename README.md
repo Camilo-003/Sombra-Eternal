@@ -25,4 +25,7 @@ Fácil de configurar, rápido y estable.
 - ✅ **Fácil de configurar** — Todo se controla con comandos o archivos de configuración
 
 ---
-## ESTE BOT ESTA EN DESARROLLO NO SOLO TARDAREMOS PARA OFRESERLES UN BOT LIMBIO EN TEMAS DE UTILIDAD
+
+## 🚧 Bot en desarrollo  
+
+Este bot está actualmente en desarrollo. Estamos trabajando para ofrecerles pronto un bot limpio, estable y con excelentes utilidades.
